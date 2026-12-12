@@ -212,3 +212,10 @@ xrandr --output DP-1 --set underscan on --set "underscan hborder" 48 --set "unde
 
 ### 许可证
 本补丁遵循 Linux 内核原生 GPLv2 许可证。
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
